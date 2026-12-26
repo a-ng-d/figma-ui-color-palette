@@ -4,6 +4,8 @@ import { defineConfig, loadEnv } from 'vite'
 import { sentryVitePlugin } from '@sentry/vite-plugin'
 import preact from '@preact/preset-vite'
 
+process.env.SENTRY_DISABLE_UPDATE_CHECK ??= '1'
+
 const onlyOwnPlatformTokens = () => {
   const otherTokens =
     /assets\/styles\/tokens\/modules\/(penpot|sketch|framer|yelbolt)-[a-z]+\.css$/
