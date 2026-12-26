@@ -263,6 +263,9 @@ const globalConfig: Config = {
     corsWorkerUrl: isDev
       ? 'http://localhost:8989'
       : (import.meta.env.VITE_CORS_WORKER_URL as string),
+    apiUrl: isDev
+      ? 'http://localhost:8686'
+      : 'https://api.ui-color-palette.com/v1',
     databaseUrl: import.meta.env.VITE_SUPABASE_URL as string,
     authUrl: isDev
       ? 'http://localhost:3000'

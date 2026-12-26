@@ -39,12 +39,13 @@
       "https://*.amazonaws.com",
       "https://fonts.googleapis.com",
       "https://fonts.gstatic.com",
-      "https://api.mistral.ai",
+      "https://api.ui-color-palette.com",
       "https://polar.sh",
       "https://*.polar.sh"
     ],
     "devAllowedDomains": [
       "http://localhost:3000",
+      "http://localhost:8686",
       "http://localhost:8787",
       "http://localhost:8888",
       "http://localhost:8989"
